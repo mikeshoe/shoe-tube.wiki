@@ -3,7 +3,7 @@ Welcome to the shoe-tube wiki!
 Steps to run
 
 1) Spin up MySQL database 
-* docker run --detach --name=shoe-sql --env="MYSQL_ROOT_PASSWORD=password" --publish 6603:3306 mysql
+* docker run --detach --name=shoe-sql --env="MYSQL_ROOT_PASSWORD=password" --publish 6603:3306 mysql:5.7
 
 2) Build container from source.  CD into root shoe-tube directory and issue following command. 
 * docker image build --tag shoesobjects/shoe-tube:1.0 .
