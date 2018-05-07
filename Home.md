@@ -11,5 +11,5 @@ Steps to run
 3) Start up container and map container port 80 to host port 8080
 * docker run --name=my-shoe-tube --publish 8080:80 shoesobjects/shoe-tube:1.0
 
-4) Browse to http://localhost:8080/YouPHPTube.  
+4) Browse to http://localhost:8080/YouPHPTube & http://localhost:8080/YouPHPTube-Encoder to configure  
 * When configuring, use host.docker.internal for the db host.  I also used port 6603 for MySQL in case you already had it installed.   
